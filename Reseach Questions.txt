@@ -1,0 +1,36 @@
+The following are the research questions and the corresponding actions that you need to work for your thesis
+
+1.How does the inclusion of higher-order polynomial terms (e.g., quadratic, cubic) in features improve the accuracy of ESG score estimation?
+  Actions to be performed: Run different regression algorithms including polynomial regressions of different degrees and find which model gives lower RMSE for the test data.
+
+2.Do polynomial regression models need to be tailored by industry (using materiality maps) to capture sector-specific non-linear patterns in ESG disclosures?
+ Actions to be performed: Consider two industries and generate the materials weights by using Singular value decomposition using stochastic gardient descent.
+
+3.Do polynomial models reveal inflection points (e.g., when too much ESG disclosure begins to correlate negatively with performance or ESG ratings)?
+  Actions to be performed: Run a correlation between the textual features in the next research question and the ESG rating to find the inflexion point.
+
+4.Which features out of Industry level , Quantitative ESG Indicators from Text/Tables or from public disclosures (e.g., sentiment scores, keyword frequencies) have non-linear relationships with ESG scores?
+  Actions Performed: We can explore three categories of features
+	1.Industry level Metadata extract the following features and find their relations ships with the dependent variables E/S/G scores.
+	Industry (NAICS/SIC code)
+	Firm size (log of total assets or revenue)
+	Market capitalization
+	Region (HQ location)
+	Year (to account for time trends)
+	Governance structure (board size, % independent directors — often in 10-K)
+
+	2. Quantitative ESG Indicators from Text/Tables	extract the following features and find their relations ships with the dependent variables E/S/G scores.
+ 	CO2 emissions (scope 1, 2, 3)
+	Energy consumption
+	% female employees or board members
+	Community investments / donations
+	Employee injury rates of reported regulatory violations
+
+	3. Textual features from the Sustainability reports and Annual reports extract the following features and find their relations ships with the dependent variables E/S/G scores.
+	Length & Structure		Word count, #ESG sections, ESG section length, avg. sentence length	
+	Keyword Frequencies		#mentions of “climate change”, “diversity”, “ethics”, “waste”, etc.	
+	Sentiment			ESG-specific sentiment polarity (positive/negative tone in ESG sections)	
+	Topic Modeling			Topics related to E/S/G issues via LDA/NMF Gensim, BERTopic
+	Readability			Flesch-Kincaid score, Gunning Fog Index	textstat
+	Disclosure Intensity		Ratio of ESG words to total words 
+	Greenwashing Flags		High sentiment + low hard metrics (e.g., emission disclosures)	

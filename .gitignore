@@ -1,0 +1,8 @@
+# Ignore data
+*.csv
+
+# Ignore reference papers
+*.pdf
+
+# Ignore the first PyTorch code
+firstPyTorch.py
